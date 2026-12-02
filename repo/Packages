@@ -1,23 +1,5 @@
 Package: com.dvntm.cc18
 Version: 0.0.3
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 152
-Depends: mobilesubstrate (>= 0.9.5000), firmware (< 18.0)
-Filename: debs/cc18/com.dvntm.cc18_0.0.3_iphoneos-arm.deb
-Size: 4408
-MD5sum: 50327f6133ba1f1837f3aa4052878a24
-SHA1: 6da5f2f5b4aef49acbffb1e707eaaa89ea50fa26
-SHA256: 630f3c1148cb2f42ebd1daa198fb34e42681d1e15deebeecd947fd0934b7810f
-Section: Tweaks
-Description: Round CC modules replication, like in iOS 18
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/CC18/refs/heads/main/Sileo/icon.png
-Name: CC18
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/CC18/main/Sileo/depiction.json
-
-Package: com.dvntm.cc18
-Version: 0.0.3
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 152
@@ -27,6 +9,24 @@ Size: 4414
 MD5sum: aa6ca7d2ae575b7c73e76606faf1d7d1
 SHA1: 62897f278010f963fb6c43985650cf6c86e7f946
 SHA256: ab021d689f4874c2c64a5586a57a7f3cb07b322cbd61d7fbd144acd15ae8aa61
+Section: Tweaks
+Description: Round CC modules replication, like in iOS 18
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/CC18/refs/heads/main/Sileo/icon.png
+Name: CC18
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/CC18/main/Sileo/depiction.json
+
+Package: com.dvntm.cc18
+Version: 0.0.3
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (< 18.0)
+Filename: debs/cc18/com.dvntm.cc18_0.0.3_iphoneos-arm.deb
+Size: 4408
+MD5sum: 50327f6133ba1f1837f3aa4052878a24
+SHA1: 6da5f2f5b4aef49acbffb1e707eaaa89ea50fa26
+SHA256: 630f3c1148cb2f42ebd1daa198fb34e42681d1e15deebeecd947fd0934b7810f
 Section: Tweaks
 Description: Round CC modules replication, like in iOS 18
 Author: dvntm
@@ -51,24 +51,6 @@ Author: dvntm
 Icon: https://raw.githubusercontent.com/dayanch96/CC18/refs/heads/main/Sileo/icon.png
 Name: CC18
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/CC18/main/Sileo/depiction.json
-
-Package: com.dvntm.ccappicon
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: dvntm
-Installed-Size: 152
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), firmware (<< 16.0)
-Filename: debs/ccappicon/com.dvntm.ccappicon_0.0.1_iphoneos-arm64e.deb
-Size: 3068
-MD5sum: 4efac06aa82633133f05df53f0123980
-SHA1: 8b18479053dee4af8f654eab3b6eba51f610fbd7
-SHA256: d2f40cc576fb2f341c6d71924f9e4c364f8cc38cba7b4e73406738c2fb59ac22
-Section: Tweaks
-Description: No app icon in Now Playing and Control Center artworks
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/CCAppIcon/refs/heads/main/Sileo/icon.png
-Name: CCAppIcon
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/CCAppIcon/main/Sileo/depiction.json
 
 Package: com.dvntm.ccappicon
 Version: 0.0.1
@@ -106,6 +88,24 @@ Icon: https://raw.githubusercontent.com/dayanch96/CCAppIcon/refs/heads/main/Sile
 Name: CCAppIcon
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/CCAppIcon/main/Sileo/depiction.json
 
+Package: com.dvntm.ccappicon
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), firmware (<< 16.0)
+Filename: debs/ccappicon/com.dvntm.ccappicon_0.0.1_iphoneos-arm64e.deb
+Size: 3068
+MD5sum: 4efac06aa82633133f05df53f0123980
+SHA1: 8b18479053dee4af8f654eab3b6eba51f610fbd7
+SHA256: d2f40cc576fb2f341c6d71924f9e4c364f8cc38cba7b4e73406738c2fb59ac22
+Section: Tweaks
+Description: No app icon in Now Playing and Control Center artworks
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/CCAppIcon/refs/heads/main/Sileo/icon.png
+Name: CCAppIcon
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/CCAppIcon/main/Sileo/depiction.json
+
 Package: com.dvntm.fastlock
 Version: 0.0.1
 Architecture: iphoneos-arm
@@ -117,6 +117,24 @@ Size: 39280
 MD5sum: 3eb4f5f016da77c024c4790e294f8a57
 SHA1: 33a80c09fd870998bb1b47664e45118a048f1779
 SHA256: 2e010085ccecda6ccb76336c2b8ed7c9cf70591c7303c7661323d00c8410dfee
+Section: Tweaks
+Description: Lock your screen using gestures on SpringBoard
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/FastLock/refs/heads/main/Sileo/icon.png
+Name: FastLock
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/FastLock/main/Sileo/depiction.json
+
+Package: com.dvntm.fastlock
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 436
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/fastlock/com.dvntm.fastlock_0.0.1_iphoneos-arm64.deb
+Size: 39324
+MD5sum: 6209c8d1666ae2a45337a940855d2140
+SHA1: a31f099f0b7aab4e079c7c04bc6c55e52a0a9324
+SHA256: 6d43ed91ea012258e8cfbcd083bf96371484e63835fe846e218998372a0a0908
 Section: Tweaks
 Description: Lock your screen using gestures on SpringBoard
 Author: dvntm
@@ -143,16 +161,16 @@ Name: FastLock
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/FastLock/main/Sileo/depiction.json
 
 Package: com.dvntm.fastlock
-Version: 0.0.1
-Architecture: iphoneos-arm64
+Version: 1.0
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
-Installed-Size: 436
+Installed-Size: 836
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/fastlock/com.dvntm.fastlock_0.0.1_iphoneos-arm64.deb
-Size: 39324
-MD5sum: 6209c8d1666ae2a45337a940855d2140
-SHA1: a31f099f0b7aab4e079c7c04bc6c55e52a0a9324
-SHA256: 6d43ed91ea012258e8cfbcd083bf96371484e63835fe846e218998372a0a0908
+Filename: debs/fastlock/com.dvntm.fastlock_1.0_iphoneos-arm64e.deb
+Size: 380868
+MD5sum: 0b97bdf21eed1fb24e0ecd90559598fb
+SHA1: 3eba594c0b4448131f8269d554a7b9ab5d750165
+SHA256: 23002b1eb72a02bd12bf35cea3a665aa028c8a3677db7b79eada0c0dbf2c3d49
 Section: Tweaks
 Description: Lock your screen using gestures on SpringBoard
 Author: dvntm
@@ -197,16 +215,16 @@ Name: FastLock
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/FastLock/main/Sileo/depiction.json
 
 Package: com.dvntm.fastlock
-Version: 1.0
-Architecture: iphoneos-arm64e
+Version: 1.0.1
+Architecture: iphoneos-arm64
 Maintainer: dvntm
-Installed-Size: 836
+Installed-Size: 856
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/fastlock/com.dvntm.fastlock_1.0_iphoneos-arm64e.deb
-Size: 380868
-MD5sum: 0b97bdf21eed1fb24e0ecd90559598fb
-SHA1: 3eba594c0b4448131f8269d554a7b9ab5d750165
-SHA256: 23002b1eb72a02bd12bf35cea3a665aa028c8a3677db7b79eada0c0dbf2c3d49
+Filename: debs/fastlock/com.dvntm.fastlock_1.0.1_iphoneos-arm64.deb
+Size: 383248
+MD5sum: 4396999a95d1093c5823c5918b8dafdb
+SHA1: 7f53a46730316a0d19630ed51c69aea912dbd19f
+SHA256: 459069e839cc7d95b3c3fe665d0613e13bd209577b76bfbe7f75cdb0c73d8f6e
 Section: Tweaks
 Description: Lock your screen using gestures on SpringBoard
 Author: dvntm
@@ -225,24 +243,6 @@ Size: 381912
 MD5sum: c43981bb510e7d963aeec41bb350dd08
 SHA1: b063759cc1747aba75dfff82df159027ab6cc573
 SHA256: 3a6c0f022c8b0ce8ebd101fa2cc8a49194623b5980cdda24f8ac670c84398006
-Section: Tweaks
-Description: Lock your screen using gestures on SpringBoard
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/FastLock/refs/heads/main/Sileo/icon.png
-Name: FastLock
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/FastLock/main/Sileo/depiction.json
-
-Package: com.dvntm.fastlock
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: dvntm
-Installed-Size: 856
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/fastlock/com.dvntm.fastlock_1.0.1_iphoneos-arm64.deb
-Size: 383248
-MD5sum: 4396999a95d1093c5823c5918b8dafdb
-SHA1: 7f53a46730316a0d19630ed51c69aea912dbd19f
-SHA256: 459069e839cc7d95b3c3fe665d0613e13bd209577b76bfbe7f75cdb0c73d8f6e
 Section: Tweaks
 Description: Lock your screen using gestures on SpringBoard
 Author: dvntm
@@ -288,24 +288,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Flow/main/Sileo/depi
 
 Package: com.dvntm.flow
 Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: dvntm, nowesr1
-Installed-Size: 532
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/flow/com.dvntm.flow_1.0_iphoneos-arm.deb
-Size: 228538
-MD5sum: 72962d7f19ddff4e60814a54490c1d86
-SHA1: b398f1be3cb22c81e5e325b2e40e2aa07c640924
-SHA256: c80a1a540cc9382636da60014babe7087bb47a6a435f94f7b9d714109e8c2bab
-Section: Tweaks
-Description: A lightweight Messenger enhancer
-Author: dvntm, nowesr1
-Icon: https://raw.githubusercontent.com/dayanch96/Flow/refs/heads/main/Sileo/icon.png
-Name: Flow for Messenger
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Flow/main/Sileo/depiction.json
-
-Package: com.dvntm.flow
-Version: 1.0
 Architecture: iphoneos-arm64e
 Maintainer: dvntm, nowesr1
 Installed-Size: 532
@@ -315,6 +297,24 @@ Size: 228062
 MD5sum: c249a6b9be75ca83dde644867ccd1272
 SHA1: 51dfeb6f1b8c0f3a6469a641a44244ff6e839fb6
 SHA256: 53b3afbd891ecd26a835279dad665d5b481c66183c3244aec97daa7a07d3120e
+Section: Tweaks
+Description: A lightweight Messenger enhancer
+Author: dvntm, nowesr1
+Icon: https://raw.githubusercontent.com/dayanch96/Flow/refs/heads/main/Sileo/icon.png
+Name: Flow for Messenger
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Flow/main/Sileo/depiction.json
+
+Package: com.dvntm.flow
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: dvntm, nowesr1
+Installed-Size: 532
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/flow/com.dvntm.flow_1.0_iphoneos-arm.deb
+Size: 228538
+MD5sum: 72962d7f19ddff4e60814a54490c1d86
+SHA1: b398f1be3cb22c81e5e325b2e40e2aa07c640924
+SHA256: c80a1a540cc9382636da60014babe7087bb47a6a435f94f7b9d714109e8c2bab
 Section: Tweaks
 Description: A lightweight Messenger enhancer
 Author: dvntm, nowesr1
@@ -342,24 +342,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depi
 
 Package: com.dvntm.glow
 Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: dvntm, nowesr1
-Installed-Size: 1248
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/glow/com.dvntm.glow_1.0_iphoneos-arm64.deb
-Size: 685718
-MD5sum: f699be6ea557226c19508f70097b8728
-SHA1: 79d479b1d4f99bf45b5a33ba66694b1fd3ff9660
-SHA256: e8de653de9c1dc383c2a617807a32ccbbd2b4c30a67fadcbacae7860ef2f6f7d
-Section: Tweaks
-Description: Cleaner. Smarter. Yours.
-Author: dvntm, nowesr1
-Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
-Name: Glow for Facebook
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
-
-Package: com.dvntm.glow
-Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: dvntm, nowesr1
 Installed-Size: 1248
@@ -377,16 +359,16 @@ Name: Glow for Facebook
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
 
 Package: com.dvntm.glow
-Version: 1.0.1
+Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: dvntm, nowesr1
 Installed-Size: 1248
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/glow/com.dvntm.glow_1.0.1_iphoneos-arm64.deb
-Size: 686320
-MD5sum: 48cf07537952acc197a4b3494905f54e
-SHA1: b43c39beba7252d6238ba267b7c12893d1308f62
-SHA256: c6ef617e55076f0f77255eb0f24517dfeefb696294e6b67f4a1cdcd9240f81cf
+Filename: debs/glow/com.dvntm.glow_1.0_iphoneos-arm64.deb
+Size: 685718
+MD5sum: f699be6ea557226c19508f70097b8728
+SHA1: 79d479b1d4f99bf45b5a33ba66694b1fd3ff9660
+SHA256: e8de653de9c1dc383c2a617807a32ccbbd2b4c30a67fadcbacae7860ef2f6f7d
 Section: Tweaks
 Description: Cleaner. Smarter. Yours.
 Author: dvntm, nowesr1
@@ -431,16 +413,16 @@ Name: Glow for Facebook
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
 
 Package: com.dvntm.glow
-Version: 1.1
-Architecture: iphoneos-arm64e
+Version: 1.0.1
+Architecture: iphoneos-arm64
 Maintainer: dvntm, nowesr1
-Installed-Size: 20028
+Installed-Size: 1248
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/glow/com.dvntm.glow_1.1_iphoneos-arm64e.deb
-Size: 7804746
-MD5sum: 606f5498fa07ed8aef2d86c40c17e585
-SHA1: cf01a5e2a1b0ae8baa0f0da2f5578950c798974c
-SHA256: cca38835ccee758d8735c5f04e57b3f96ab0524799342eec6fb3fc240d3359a0
+Filename: debs/glow/com.dvntm.glow_1.0.1_iphoneos-arm64.deb
+Size: 686320
+MD5sum: 48cf07537952acc197a4b3494905f54e
+SHA1: b43c39beba7252d6238ba267b7c12893d1308f62
+SHA256: c6ef617e55076f0f77255eb0f24517dfeefb696294e6b67f4a1cdcd9240f81cf
 Section: Tweaks
 Description: Cleaner. Smarter. Yours.
 Author: dvntm, nowesr1
@@ -468,6 +450,24 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depi
 
 Package: com.dvntm.glow
 Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: dvntm, nowesr1
+Installed-Size: 20028
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/glow/com.dvntm.glow_1.1_iphoneos-arm64e.deb
+Size: 7804746
+MD5sum: 606f5498fa07ed8aef2d86c40c17e585
+SHA1: cf01a5e2a1b0ae8baa0f0da2f5578950c798974c
+SHA256: cca38835ccee758d8735c5f04e57b3f96ab0524799342eec6fb3fc240d3359a0
+Section: Tweaks
+Description: Cleaner. Smarter. Yours.
+Author: dvntm, nowesr1
+Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
+Name: Glow for Facebook
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
+
+Package: com.dvntm.glow
+Version: 1.1
 Architecture: iphoneos-arm
 Maintainer: dvntm, nowesr1
 Installed-Size: 20028
@@ -477,6 +477,24 @@ Size: 7803030
 MD5sum: 49216692e408186fc484b9a2c399a58d
 SHA1: 8d27e9df11a7282fb0919b8c2f59600408f90dae
 SHA256: ef1dbe99915e0207982bb3901f81ca1f149bb0b34e031fe2ff6038624dced7df
+Section: Tweaks
+Description: Cleaner. Smarter. Yours.
+Author: dvntm, nowesr1
+Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
+Name: Glow for Facebook
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
+
+Package: com.dvntm.glow
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: dvntm, nowesr1
+Installed-Size: 16888
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/glow/com.dvntm.glow_1.2_iphoneos-arm64.deb
+Size: 6865466
+MD5sum: d7d3f701a2ade2dab24f4047cc47ca0b
+SHA1: 21ab58c543b82249b704fd09545227778d288f4a
+SHA256: 48f7b23012b47ee0320eca0980279c8ddef5488d01fab55639ada0a85ee7a10a
 Section: Tweaks
 Description: Cleaner. Smarter. Yours.
 Author: dvntm, nowesr1
@@ -521,24 +539,6 @@ Name: Glow for Facebook
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
 
 Package: com.dvntm.glow
-Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: dvntm, nowesr1
-Installed-Size: 16888
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/glow/com.dvntm.glow_1.2_iphoneos-arm64.deb
-Size: 6865466
-MD5sum: d7d3f701a2ade2dab24f4047cc47ca0b
-SHA1: 21ab58c543b82249b704fd09545227778d288f4a
-SHA256: 48f7b23012b47ee0320eca0980279c8ddef5488d01fab55639ada0a85ee7a10a
-Section: Tweaks
-Description: Cleaner. Smarter. Yours.
-Author: dvntm, nowesr1
-Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
-Name: Glow for Facebook
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
-
-Package: com.dvntm.glow
 Version: 1.3
 Architecture: iphoneos-arm64
 Maintainer: dvntm, nowesr1
@@ -558,24 +558,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depi
 
 Package: com.dvntm.glow
 Version: 1.3
-Architecture: iphoneos-arm64e
-Maintainer: dvntm, nowesr1
-Installed-Size: 16996
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/glow/com.dvntm.glow_1.3_iphoneos-arm64e.deb
-Size: 6901330
-MD5sum: 611ee6b70d6e864dfc0572ab153912e4
-SHA1: eb4766eb6dfbd92ce512765bda42af380c9894b9
-SHA256: 306ffb929112144c10fc4de3c16e427379f13734752550f6c655fa5b5f75cf5f
-Section: Tweaks
-Description: Cleaner. Smarter. Yours.
-Author: dvntm, nowesr1
-Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
-Name: Glow for Facebook
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
-
-Package: com.dvntm.glow
-Version: 1.3
 Architecture: iphoneos-arm
 Maintainer: dvntm, nowesr1
 Installed-Size: 16996
@@ -585,6 +567,24 @@ Size: 6900216
 MD5sum: 14854601b552b4e325f4421cab400348
 SHA1: 0f484a7c03e8ef94bf153da814143ea958cac0f6
 SHA256: c9180a11ee97101e1c0810755973b9440f3690c1405e8c5a6acc889095afda49
+Section: Tweaks
+Description: Cleaner. Smarter. Yours.
+Author: dvntm, nowesr1
+Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
+Name: Glow for Facebook
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
+
+Package: com.dvntm.glow
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: dvntm, nowesr1
+Installed-Size: 16996
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/glow/com.dvntm.glow_1.3_iphoneos-arm64e.deb
+Size: 6901330
+MD5sum: 611ee6b70d6e864dfc0572ab153912e4
+SHA1: eb4766eb6dfbd92ce512765bda42af380c9894b9
+SHA256: 306ffb929112144c10fc4de3c16e427379f13734752550f6c655fa5b5f75cf5f
 Section: Tweaks
 Description: Cleaner. Smarter. Yours.
 Author: dvntm, nowesr1
@@ -612,24 +612,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depi
 
 Package: com.dvntm.glow
 Version: 1.3.1
-Architecture: iphoneos-arm
-Maintainer: dvntm, nowesr1
-Installed-Size: 17004
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/glow/com.dvntm.glow_1.3.1_iphoneos-arm.deb
-Size: 6902718
-MD5sum: 8f3108265d6a593ecd2bbf6bb89867af
-SHA1: 90e5d1d2a3c54c285b3b66c59fd9aa8535471f85
-SHA256: 5ef3af7d5291b13cf012ecb0bffa9b7723d437a6590466b5da2ea67feb0f39b4
-Section: Tweaks
-Description: Cleaner. Smarter. Yours.
-Author: dvntm, nowesr1
-Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
-Name: Glow for Facebook
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
-
-Package: com.dvntm.glow
-Version: 1.3.1
 Architecture: iphoneos-arm64
 Maintainer: dvntm, nowesr1
 Installed-Size: 17004
@@ -646,17 +628,35 @@ Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/ico
 Name: Glow for Facebook
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
 
+Package: com.dvntm.glow
+Version: 1.3.1
+Architecture: iphoneos-arm
+Maintainer: dvntm, nowesr1
+Installed-Size: 17004
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/glow/com.dvntm.glow_1.3.1_iphoneos-arm.deb
+Size: 6902718
+MD5sum: 8f3108265d6a593ecd2bbf6bb89867af
+SHA1: 90e5d1d2a3c54c285b3b66c59fd9aa8535471f85
+SHA256: 5ef3af7d5291b13cf012ecb0bffa9b7723d437a6590466b5da2ea67feb0f39b4
+Section: Tweaks
+Description: Cleaner. Smarter. Yours.
+Author: dvntm, nowesr1
+Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
+Name: Glow for Facebook
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Glow/main/Sileo/depiction.json
+
 Package: com.dvntm.infuseplus
 Version: 2.2
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 1132
 Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.2_iphoneos-arm.deb
-Size: 406180
-MD5sum: 036247ace1807ebf3b562eceb2165e90
-SHA1: 8af9ae8ea15cc0783b37e59a9faf270719c8b350
-SHA256: 56e8ef02c0fe6032fd8fd6ac315add69ff1be63463560ebee4363d739dcfc86c
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.2_iphoneos-arm64e.deb
+Size: 405142
+MD5sum: 57a609f56321d15bd837b4810d23c2ce
+SHA1: 859acacaa3b45ac03a005f15fb4d1e290a74155c
+SHA256: ce35fe119940100a2c252356895b6d5b0d71784c152a87c8ed02f641f1a7dcec
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -684,15 +684,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Reso
 
 Package: com.dvntm.infuseplus
 Version: 2.2
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: dvntm
 Installed-Size: 1132
 Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.2_iphoneos-arm64e.deb
-Size: 405142
-MD5sum: 57a609f56321d15bd837b4810d23c2ce
-SHA1: 859acacaa3b45ac03a005f15fb4d1e290a74155c
-SHA256: ce35fe119940100a2c252356895b6d5b0d71784c152a87c8ed02f641f1a7dcec
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.2_iphoneos-arm.deb
+Size: 406180
+MD5sum: 036247ace1807ebf3b562eceb2165e90
+SHA1: 8af9ae8ea15cc0783b37e59a9faf270719c8b350
+SHA256: 56e8ef02c0fe6032fd8fd6ac315add69ff1be63463560ebee4363d739dcfc86c
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -720,6 +720,24 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Reso
 
 Package: com.dvntm.infuseplus
 Version: 2.3
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 1140
+Depends: mobilesubstrate
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.3_iphoneos-arm64.deb
+Size: 416962
+MD5sum: 2b17c237152b68cef00f31c11e962fdb
+SHA1: 46d0e32caae6dba1709d68a8a61c20b63727d8a6
+SHA256: 2854e5298319416821f369a838311b554e7888727528b7e1ad073c311e68c929
+Section: Tweaks
+Description: Enhancer for Infuse app
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
+Name: Infuse Plus
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
+
+Package: com.dvntm.infuseplus
+Version: 2.3
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 1140
@@ -737,16 +755,16 @@ Name: Infuse Plus
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
 
 Package: com.dvntm.infuseplus
-Version: 2.3
-Architecture: iphoneos-arm64
+Version: 2.3.1
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
-Installed-Size: 1140
+Installed-Size: 1156
 Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.3_iphoneos-arm64.deb
-Size: 416962
-MD5sum: 2b17c237152b68cef00f31c11e962fdb
-SHA1: 46d0e32caae6dba1709d68a8a61c20b63727d8a6
-SHA256: 2854e5298319416821f369a838311b554e7888727528b7e1ad073c311e68c929
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.3.1_iphoneos-arm64e.deb
+Size: 421432
+MD5sum: c5e715e889e0cac3035dc4c16f108c92
+SHA1: 2c429ecc8486ee8afae65adcbe86383288cf8af9
+SHA256: 93619f352f308cd886eb17646db4785623c8b89ad79f6c05919d9d028f748632
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -791,24 +809,6 @@ Name: Infuse Plus
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
 
 Package: com.dvntm.infuseplus
-Version: 2.3.1
-Architecture: iphoneos-arm64e
-Maintainer: dvntm
-Installed-Size: 1156
-Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.3.1_iphoneos-arm64e.deb
-Size: 421432
-MD5sum: c5e715e889e0cac3035dc4c16f108c92
-SHA1: 2c429ecc8486ee8afae65adcbe86383288cf8af9
-SHA256: 93619f352f308cd886eb17646db4785623c8b89ad79f6c05919d9d028f748632
-Section: Tweaks
-Description: Enhancer for Infuse app
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
-Name: Infuse Plus
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
-
-Package: com.dvntm.infuseplus
 Version: 2.4
 Architecture: iphoneos-arm64
 Maintainer: dvntm
@@ -819,24 +819,6 @@ Size: 445656
 MD5sum: 67c941de7ada91ed71f1180b65ba8f77
 SHA1: a57d4b0be36e602826cf73e1e27586dc3df7280c
 SHA256: 1fd7b39a727cf4259797810ff8f2e020883f7feb5a17d543ded76e4dcc223183
-Section: Tweaks
-Description: Enhancer for Infuse app
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
-Name: Infuse Plus
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
-
-Package: com.dvntm.infuseplus
-Version: 2.4
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 1248
-Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.4_iphoneos-arm.deb
-Size: 445474
-MD5sum: f355a0e8f5891633a56047d942169144
-SHA1: 2e1c6103ae1b066a6035cfe2b82a4cdb4a672dfe
-SHA256: fe11aba6e3a65527c9f10e3e38c84013833c0df97344d2d8c89b4a276db983c5
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -863,16 +845,34 @@ Name: Infuse Plus
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
 
 Package: com.dvntm.infuseplus
-Version: 2.4.1
+Version: 2.4
 Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 1248
+Depends: mobilesubstrate
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.4_iphoneos-arm.deb
+Size: 445474
+MD5sum: f355a0e8f5891633a56047d942169144
+SHA1: 2e1c6103ae1b066a6035cfe2b82a4cdb4a672dfe
+SHA256: fe11aba6e3a65527c9f10e3e38c84013833c0df97344d2d8c89b4a276db983c5
+Section: Tweaks
+Description: Enhancer for Infuse app
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
+Name: Infuse Plus
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
+
+Package: com.dvntm.infuseplus
+Version: 2.4.1
+Architecture: iphoneos-arm64
 Maintainer: dvntm
 Installed-Size: 1220
 Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.4.1_iphoneos-arm.deb
-Size: 446384
-MD5sum: 248209e2e69f5371fbbcccb129581067
-SHA1: 9a704aa80152d1f90d80758638d89eb845494142
-SHA256: 5ed300119c1ad47fc8244072c31f403ebf62490991582837b74e9bafaba91c6a
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.4.1_iphoneos-arm64.deb
+Size: 446736
+MD5sum: c9cd39c5310e29e9eea0696e991ec642
+SHA1: 83f274b3835adf96243f94d46ec203fc4994df34
+SHA256: b505aa47412366a7dfd4aee1fdb6ffb7d32dd2f583447e4e03a3bdf1b3f26572
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -900,15 +900,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Reso
 
 Package: com.dvntm.infuseplus
 Version: 2.4.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: dvntm
 Installed-Size: 1220
 Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.4.1_iphoneos-arm64.deb
-Size: 446736
-MD5sum: c9cd39c5310e29e9eea0696e991ec642
-SHA1: 83f274b3835adf96243f94d46ec203fc4994df34
-SHA256: b505aa47412366a7dfd4aee1fdb6ffb7d32dd2f583447e4e03a3bdf1b3f26572
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.4.1_iphoneos-arm.deb
+Size: 446384
+MD5sum: 248209e2e69f5371fbbcccb129581067
+SHA1: 9a704aa80152d1f90d80758638d89eb845494142
+SHA256: 5ed300119c1ad47fc8244072c31f403ebf62490991582837b74e9bafaba91c6a
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -972,24 +972,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Reso
 
 Package: com.dvntm.infuseplus
 Version: 2.6
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 972
-Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.6_iphoneos-arm.deb
-Size: 495686
-MD5sum: 56c2433a5240577966b0f99dc3a6e59d
-SHA1: 6c7e8ea8b5dd483d0ed95904eeb47789439eac50
-SHA256: b7d37e4577a892ee990224070639e021ef229b39c8a90ee557e8f9e884f768fd
-Section: Tweaks
-Description: Enhancer for Infuse app
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
-Name: Infuse Plus
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
-
-Package: com.dvntm.infuseplus
-Version: 2.6
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 972
@@ -1025,16 +1007,16 @@ Name: Infuse Plus
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
 
 Package: com.dvntm.infuseplus
-Version: 2.6.1
-Architecture: iphoneos-arm64e
+Version: 2.6
+Architecture: iphoneos-arm
 Maintainer: dvntm
-Installed-Size: 1028
+Installed-Size: 972
 Depends: mobilesubstrate
-Filename: debs/infuseplus/com.dvntm.infuseplus_2.6.1_iphoneos-arm64e.deb
-Size: 509504
-MD5sum: 5b1cb1e63c4f16f3f800f15d747701d1
-SHA1: ad71ec519150a3074dac4757dc0d639bc3c3d557
-SHA256: 8f0cf9111b315f19b37181231831676ec8ceb98be695b4dc36205f61c8611a50
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.6_iphoneos-arm.deb
+Size: 495686
+MD5sum: 56c2433a5240577966b0f99dc3a6e59d
+SHA1: 6c7e8ea8b5dd483d0ed95904eeb47789439eac50
+SHA256: b7d37e4577a892ee990224070639e021ef229b39c8a90ee557e8f9e884f768fd
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -1071,6 +1053,24 @@ Size: 510064
 MD5sum: 41617efff083b9c2842c67ddc0374560
 SHA1: 9d0ad3142b91afac6229649988dc7829a2cd5820
 SHA256: 5c00ff34fd809cb5da6cbc97f9c5f4377140bb5c0b07a763bbe20e25f1c26974
+Section: Tweaks
+Description: Enhancer for Infuse app
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
+Name: Infuse Plus
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
+
+Package: com.dvntm.infuseplus
+Version: 2.6.1
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 1028
+Depends: mobilesubstrate
+Filename: debs/infuseplus/com.dvntm.infuseplus_2.6.1_iphoneos-arm64e.deb
+Size: 509504
+MD5sum: 5b1cb1e63c4f16f3f800f15d747701d1
+SHA1: ad71ec519150a3074dac4757dc0d639bc3c3d557
+SHA256: 8f0cf9111b315f19b37181231831676ec8ceb98be695b4dc36205f61c8611a50
 Section: Tweaks
 Description: Enhancer for Infuse app
 Author: dvntm
@@ -1152,24 +1152,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/OrwellVK/main/Sileo/
 
 Package: com.dvntm.ovk
 Version: 1.1.6
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 28456
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/orwellvk/com.dvntm.ovk_1.1.6_iphoneos-arm.deb
-Size: 10214918
-MD5sum: f7c7d954d3f55774040a22de570d1534
-SHA1: 1f52d6dc3c7f3a019613965f122470f189af9805
-SHA256: 4d028138cbc29249624a3be0d1d6ce85f62457b98da07ba1573b395db99c9c30
-Section: Tweaks
-Description: A subtle shift from the familiar
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/OrwellVK/refs/heads/main/Sileo/icon.png
-Name: OrwellVK
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/OrwellVK/main/Sileo/depiction.json
-
-Package: com.dvntm.ovk
-Version: 1.1.6
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 28456
@@ -1187,16 +1169,16 @@ Name: OrwellVK
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/OrwellVK/main/Sileo/depiction.json
 
 Package: com.dvntm.ovk
-Version: 1.2
-Architecture: iphoneos-arm64e
+Version: 1.1.6
+Architecture: iphoneos-arm
 Maintainer: dvntm
-Installed-Size: 28656
+Installed-Size: 28456
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/orwellvk/com.dvntm.ovk_1.2_iphoneos-arm64e.deb
-Size: 10259520
-MD5sum: c3246fbd5003498189f3f9ef985d3f4d
-SHA1: e10e9481e42b4778ddf36a4f649e042e2f70d980
-SHA256: 6a33dae7ada265c72b3af00172294ffcfd7d4a876b9b0d7c0e15c6a2b3711f81
+Filename: debs/orwellvk/com.dvntm.ovk_1.1.6_iphoneos-arm.deb
+Size: 10214918
+MD5sum: f7c7d954d3f55774040a22de570d1534
+SHA1: 1f52d6dc3c7f3a019613965f122470f189af9805
+SHA256: 4d028138cbc29249624a3be0d1d6ce85f62457b98da07ba1573b395db99c9c30
 Section: Tweaks
 Description: A subtle shift from the familiar
 Author: dvntm
@@ -1240,17 +1222,35 @@ Icon: https://raw.githubusercontent.com/dayanch96/OrwellVK/refs/heads/main/Sileo
 Name: OrwellVK
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/OrwellVK/main/Sileo/depiction.json
 
+Package: com.dvntm.ovk
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 28656
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/orwellvk/com.dvntm.ovk_1.2_iphoneos-arm64e.deb
+Size: 10259520
+MD5sum: c3246fbd5003498189f3f9ef985d3f4d
+SHA1: e10e9481e42b4778ddf36a4f649e042e2f70d980
+SHA256: 6a33dae7ada265c72b3af00172294ffcfd7d4a876b9b0d7c0e15c6a2b3711f81
+Section: Tweaks
+Description: A subtle shift from the familiar
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/OrwellVK/refs/heads/main/Sileo/icon.png
+Name: OrwellVK
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/OrwellVK/main/Sileo/depiction.json
+
 Package: com.dvntm.showmytouches
 Version: 2.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 588
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/smt/com.dvntm.showmytouches_2.0_iphoneos-arm.deb
-Size: 88666
-MD5sum: 3f0bbb8c661a9f28a92142497beab5f6
-SHA1: 877a7029ab944d0d1c16cd9fd2bc3888f594dd19
-SHA256: 4c364517d2b658a53ec2c80e207e1336e751602489bf17a6670d81804244b828
+Filename: debs/smt/com.dvntm.showmytouches_2.0_iphoneos-arm64e.deb
+Size: 87554
+MD5sum: 4533ddee609dc9ac19b402ffc468dd0e
+SHA1: db740ed411e52cbf715a0f2fe15d27ad5467f5ee
+SHA256: affd98e4d12e925f40ea46e9ff0e208839e3837ccc64e1afba120142db7d2d0d
 Section: Tweaks
 Description: Displays your touch interactions!
 Author: dvntm
@@ -1278,15 +1278,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/ShowMyTouches/main/R
 
 Package: com.dvntm.showmytouches
 Version: 2.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: dvntm
 Installed-Size: 588
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/smt/com.dvntm.showmytouches_2.0_iphoneos-arm64e.deb
-Size: 87554
-MD5sum: 4533ddee609dc9ac19b402ffc468dd0e
-SHA1: db740ed411e52cbf715a0f2fe15d27ad5467f5ee
-SHA256: affd98e4d12e925f40ea46e9ff0e208839e3837ccc64e1afba120142db7d2d0d
+Filename: debs/smt/com.dvntm.showmytouches_2.0_iphoneos-arm.deb
+Size: 88666
+MD5sum: 3f0bbb8c661a9f28a92142497beab5f6
+SHA1: 877a7029ab944d0d1c16cd9fd2bc3888f594dd19
+SHA256: 4c364517d2b658a53ec2c80e207e1336e751602489bf17a6670d81804244b828
 Section: Tweaks
 Description: Displays your touch interactions!
 Author: dvntm
@@ -1296,15 +1296,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/ShowMyTouches/main/R
 
 Package: com.dvntm.tweach
 Version: 2.3
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: dvntm
 Installed-Size: 20308
 Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.3_iphoneos-arm.deb
-Size: 7287998
-MD5sum: bdb8bc547b09f0091af592387af4741b
-SHA1: 27ad3be1e9310c92d2569105d7c6d4f98dec12ff
-SHA256: 4d554d347dfad8cca678e43c72e1e12033d92684e8625de3d78e3de0df8c335d
+Filename: debs/tweach/com.dvntm.tweach_2.3_iphoneos-arm64.deb
+Size: 7286324
+MD5sum: fb98235cfac0e28251dde7d17f06cf1a
+SHA1: 1f2f90c376633815e73de35c975abf5787ba118c
+SHA256: bc009eda2cae4e90aec5566717a7113def930d4318338a3b4f0e189122386ead
 Section: Tweaks
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Author: dvntm
@@ -1332,33 +1332,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/de
 
 Package: com.dvntm.tweach
 Version: 2.3
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: dvntm
 Installed-Size: 20308
 Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.3_iphoneos-arm64.deb
-Size: 7286324
-MD5sum: fb98235cfac0e28251dde7d17f06cf1a
-SHA1: 1f2f90c376633815e73de35c975abf5787ba118c
-SHA256: bc009eda2cae4e90aec5566717a7113def930d4318338a3b4f0e189122386ead
-Section: Tweaks
-Description: Download your favorite clips, VODs and Live Streams with Tweach!
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
-Name: Tweach
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
-
-Package: com.dvntm.tweach
-Version: 2.3.1
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 20356
-Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.3.1_iphoneos-arm.deb
-Size: 7299176
-MD5sum: 7a9096110d87ab7170718ddb98e35200
-SHA1: 55b53bd702e4aeeb230662d39a336fafb8dffb41
-SHA256: d6ff7444e3348207e9738387e6beb8b6e6cb2e7bc08b09a5135bdf809a21824d
+Filename: debs/tweach/com.dvntm.tweach_2.3_iphoneos-arm.deb
+Size: 7287998
+MD5sum: bdb8bc547b09f0091af592387af4741b
+SHA1: 27ad3be1e9310c92d2569105d7c6d4f98dec12ff
+SHA256: 4d554d347dfad8cca678e43c72e1e12033d92684e8625de3d78e3de0df8c335d
 Section: Tweaks
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Author: dvntm
@@ -1386,6 +1368,24 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/de
 
 Package: com.dvntm.tweach
 Version: 2.3.1
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 20356
+Depends: mobilesubstrate
+Filename: debs/tweach/com.dvntm.tweach_2.3.1_iphoneos-arm.deb
+Size: 7299176
+MD5sum: 7a9096110d87ab7170718ddb98e35200
+SHA1: 55b53bd702e4aeeb230662d39a336fafb8dffb41
+SHA256: d6ff7444e3348207e9738387e6beb8b6e6cb2e7bc08b09a5135bdf809a21824d
+Section: Tweaks
+Description: Download your favorite clips, VODs and Live Streams with Tweach!
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
+Name: Tweach
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
+
+Package: com.dvntm.tweach
+Version: 2.3.1
 Architecture: iphoneos-arm64
 Maintainer: dvntm
 Installed-Size: 20356
@@ -1404,15 +1404,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/de
 
 Package: com.dvntm.tweach
 Version: 2.3.2
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: dvntm
 Installed-Size: 20372
 Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.3.2_iphoneos-arm64e.deb
-Size: 7294814
-MD5sum: 4139b1135eb1a4f15b0f85182d6d2540
-SHA1: 96d95137447f38dd34196e9dfaa52a04b5d270d2
-SHA256: 2637ab6b71051f31574ca2c28999961293ffde4d29e68e5a921e561a93207635
+Filename: debs/tweach/com.dvntm.tweach_2.3.2_iphoneos-arm.deb
+Size: 7300250
+MD5sum: f1f8f8753c6223f482697804b6f6076b
+SHA1: d0aad076c788f5386ba23d31073ae808f6535783
+SHA256: 9bfdf24962604519237d367eeadee076566ea7fbf807c4111af7b2a307d15180
 Section: Tweaks
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Author: dvntm
@@ -1440,33 +1440,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/de
 
 Package: com.dvntm.tweach
 Version: 2.3.2
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 20372
 Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.3.2_iphoneos-arm.deb
-Size: 7300250
-MD5sum: f1f8f8753c6223f482697804b6f6076b
-SHA1: d0aad076c788f5386ba23d31073ae808f6535783
-SHA256: 9bfdf24962604519237d367eeadee076566ea7fbf807c4111af7b2a307d15180
-Section: Tweaks
-Description: Download your favorite clips, VODs and Live Streams with Tweach!
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
-Name: Tweach
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
-
-Package: com.dvntm.tweach
-Version: 2.3.3
-Architecture: iphoneos-arm64e
-Maintainer: dvntm
-Installed-Size: 20376
-Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.3.3_iphoneos-arm64e.deb
-Size: 7298768
-MD5sum: 23f7eb8527be3343ce3d102df32420ca
-SHA1: b6a09d5649daec770f20ee60b95293e064a159e5
-SHA256: 3e3e7493a5bfec108c14ff2d6cbc1dbb8e642aff83969939cfd185c529308241
+Filename: debs/tweach/com.dvntm.tweach_2.3.2_iphoneos-arm64e.deb
+Size: 7294814
+MD5sum: 4139b1135eb1a4f15b0f85182d6d2540
+SHA1: 96d95137447f38dd34196e9dfaa52a04b5d270d2
+SHA256: 2637ab6b71051f31574ca2c28999961293ffde4d29e68e5a921e561a93207635
 Section: Tweaks
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Author: dvntm
@@ -1485,6 +1467,24 @@ Size: 7296114
 MD5sum: c37d6cde46b1012a8773a68eb1af016f
 SHA1: 97be0f06b1259757a5ab3e653f125d1c36a18651
 SHA256: 4074f5129b536fa51d6f154d1caff7fcebf5084e2bc0c89d85da0dc89df8b4c5
+Section: Tweaks
+Description: Download your favorite clips, VODs and Live Streams with Tweach!
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
+Name: Tweach
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
+
+Package: com.dvntm.tweach
+Version: 2.3.3
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 20376
+Depends: mobilesubstrate
+Filename: debs/tweach/com.dvntm.tweach_2.3.3_iphoneos-arm64e.deb
+Size: 7298768
+MD5sum: 23f7eb8527be3343ce3d102df32420ca
+SHA1: b6a09d5649daec770f20ee60b95293e064a159e5
+SHA256: 3e3e7493a5bfec108c14ff2d6cbc1dbb8e642aff83969939cfd185c529308241
 Section: Tweaks
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Author: dvntm
@@ -1530,24 +1530,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/de
 
 Package: com.dvntm.tweach
 Version: 2.4
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 23760
-Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.4_iphoneos-arm.deb
-Size: 8106894
-MD5sum: 3c36a25b7089e4a1e3e69763930f67a1
-SHA1: eb9006a7380ca2b2f467855749b57d6be494f5cd
-SHA256: f3bde09fe3786f6f905da23b322f079f94074398fb3fbfeb083d7eaadc9801e1
-Section: Tweaks
-Description: Download your favorite clips, VODs and Live Streams with Tweach!
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
-Name: Tweach
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
-
-Package: com.dvntm.tweach
-Version: 2.4
 Architecture: iphoneos-arm64
 Maintainer: dvntm
 Installed-Size: 23760
@@ -1565,16 +1547,34 @@ Name: Tweach
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
 
 Package: com.dvntm.tweach
+Version: 2.4
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 23760
+Depends: mobilesubstrate
+Filename: debs/tweach/com.dvntm.tweach_2.4_iphoneos-arm.deb
+Size: 8106894
+MD5sum: 3c36a25b7089e4a1e3e69763930f67a1
+SHA1: eb9006a7380ca2b2f467855749b57d6be494f5cd
+SHA256: f3bde09fe3786f6f905da23b322f079f94074398fb3fbfeb083d7eaadc9801e1
+Section: Tweaks
+Description: Download your favorite clips, VODs and Live Streams with Tweach!
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
+Name: Tweach
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
+
+Package: com.dvntm.tweach
 Version: 2.4.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: dvntm
 Installed-Size: 23844
 Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.4.1_iphoneos-arm64e.deb
-Size: 8127290
-MD5sum: baf3426cb7afc2e54bdb40ae27f3e25f
-SHA1: 7bf3c884a51bc69743c46cd71fd127530f4ba3b5
-SHA256: 2e3be2a9f0272a7d0ecf7893a5ced756746f011cd43334a9d16e2acbef713e9b
+Filename: debs/tweach/com.dvntm.tweach_2.4.1_iphoneos-arm.deb
+Size: 8127914
+MD5sum: 5e7bdb042d0e68144ac715c916bf63c1
+SHA1: 046e71ca63f645927f5d22428e5c7f58ea047d5a
+SHA256: adfa25ef5249313180e79e874fc92a092c9a94706da6fb601dd0ccb71199e833
 Section: Tweaks
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Author: dvntm
@@ -1602,39 +1602,21 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/de
 
 Package: com.dvntm.tweach
 Version: 2.4.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 23844
 Depends: mobilesubstrate
-Filename: debs/tweach/com.dvntm.tweach_2.4.1_iphoneos-arm.deb
-Size: 8127914
-MD5sum: 5e7bdb042d0e68144ac715c916bf63c1
-SHA1: 046e71ca63f645927f5d22428e5c7f58ea047d5a
-SHA256: adfa25ef5249313180e79e874fc92a092c9a94706da6fb601dd0ccb71199e833
+Filename: debs/tweach/com.dvntm.tweach_2.4.1_iphoneos-arm64e.deb
+Size: 8127290
+MD5sum: baf3426cb7afc2e54bdb40ae27f3e25f
+SHA1: 7bf3c884a51bc69743c46cd71fd127530f4ba3b5
+SHA256: 2e3be2a9f0272a7d0ecf7893a5ced756746f011cd43334a9d16e2acbef713e9b
 Section: Tweaks
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Author: dvntm
 Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
 Name: Tweach
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/Tweach/main/sileo/depiction.json
-
-Package: com.dvntm.twlegacy
-Version: 0.0.1
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 56
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/twlegacy/com.dvntm.twlegacy_0.0.1_iphoneos-arm.deb
-Size: 5960
-MD5sum: c9d062e641b696604dee935281529c8f
-SHA1: e065f47641f0a5b4bea9ef1e4692046f14110f37
-SHA256: 8f5343c817acf3bb26cf3f0606c1acd85f6271779a82285212d1213762b924c9
-Section: Tweaks
-Description: An awesome MobileSubstrate tweak!
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/NoItsNotTimeToUpdate/refs/heads/main/Sileo/icon.png
-Name: NoItsNotTimeToUpdate
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/NoItsNotTimeToUpdate/main/Sileo/depiction.json
 
 Package: com.dvntm.twlegacy
 Version: 0.0.1
@@ -1647,6 +1629,24 @@ Size: 6036
 MD5sum: 04beac79eda9095e7d7d6bbf60850dee
 SHA1: 36a92a1b6974505a52008788f2bae34eee5840ef
 SHA256: 10058405e9db27a13a3561a2e1154e33d561aa70d2b10213022cfed266211939
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/NoItsNotTimeToUpdate/refs/heads/main/Sileo/icon.png
+Name: NoItsNotTimeToUpdate
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/NoItsNotTimeToUpdate/main/Sileo/depiction.json
+
+Package: com.dvntm.twlegacy
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/twlegacy/com.dvntm.twlegacy_0.0.1_iphoneos-arm.deb
+Size: 5960
+MD5sum: c9d062e641b696604dee935281529c8f
+SHA1: e065f47641f0a5b4bea9ef1e4692046f14110f37
+SHA256: 8f5343c817acf3bb26cf3f0606c1acd85f6271779a82285212d1213762b924c9
 Section: Tweaks
 Description: An awesome MobileSubstrate tweak!
 Author: dvntm
@@ -1671,24 +1671,6 @@ Author: dvntm
 Icon: https://raw.githubusercontent.com/dayanch96/NoItsNotTimeToUpdate/refs/heads/main/Sileo/icon.png
 Name: NoItsNotTimeToUpdate
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/NoItsNotTimeToUpdate/main/Sileo/depiction.json
-
-Package: com.dvntm.ytlite
-Version: 5.2
-Architecture: iphoneos-arm64e
-Maintainer: dvntm
-Installed-Size: 20800
-Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_5.2_iphoneos-arm64e.deb
-Size: 7434214
-MD5sum: 21b6a25a11de2991ab232ef5f5debdfc
-SHA1: ddfaeb20f5756fbc2af4e05dd2bba37797cd2d6f
-SHA256: 3a4908958834265c3fb88117089a28a6d4ebd2b1d9ffced3a8cd3e38c1d4310b
-Section: Tweaks
-Description: Lightweight YouTube Enhancer
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
-Name: YTLite
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
 
 Package: com.dvntm.ytlite
 Version: 5.2
@@ -1727,16 +1709,34 @@ Name: YTLite
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
 
 Package: com.dvntm.ytlite
-Version: 5.2.1
+Version: 5.2
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
-Installed-Size: 20356
+Installed-Size: 20800
 Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm64e.deb
-Size: 7319886
-MD5sum: c4a916d4fbabe7fd29816b6a58e6b5b2
-SHA1: 37f1052b28b7b8a72207b3bf4a5f8e8c0efa954b
-SHA256: a2ddc4f15e7f933c81bdcdec2ff6364c110926b9dd92a0d3936f85bc1b9412ef
+Filename: debs/ytplus/com.dvntm.ytlite_5.2_iphoneos-arm64e.deb
+Size: 7434214
+MD5sum: 21b6a25a11de2991ab232ef5f5debdfc
+SHA1: ddfaeb20f5756fbc2af4e05dd2bba37797cd2d6f
+SHA256: 3a4908958834265c3fb88117089a28a6d4ebd2b1d9ffced3a8cd3e38c1d4310b
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 5.2.1
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 20388
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm.deb
+Size: 7336002
+MD5sum: 53ff01360d07c0c67734d7bf8365248a
+SHA1: 8175f3bc95d617d674d70c4a3fb83bef3d44bcd4
+SHA256: 5f021e68b031402c896ee4a7ae38558addf939aa6ee0248651379c04b1e66efc
 Section: Tweaks
 Description: Lightweight YouTube Enhancer
 Author: dvntm
@@ -1764,33 +1764,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resource
 
 Package: com.dvntm.ytlite
 Version: 5.2.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
-Installed-Size: 20388
+Installed-Size: 20356
 Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm.deb
-Size: 7336002
-MD5sum: 53ff01360d07c0c67734d7bf8365248a
-SHA1: 8175f3bc95d617d674d70c4a3fb83bef3d44bcd4
-SHA256: 5f021e68b031402c896ee4a7ae38558addf939aa6ee0248651379c04b1e66efc
-Section: Tweaks
-Description: Lightweight YouTube Enhancer
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
-Name: YTLite
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
-
-Package: com.dvntm.ytlite
-Version: 5.2.2
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 20504
-Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_5.2.2_iphoneos-arm.deb
-Size: 7361308
-MD5sum: 443e2dba3cf987e5388b9f408da6bd55
-SHA1: a7c7d72313cae51e6e0aa5e744faecd3d7c4d3de
-SHA256: 132db2162a7a5163c36a9c6ce5637f45139c035279bacd36e8d3b97feba4ebc7
+Filename: debs/ytplus/com.dvntm.ytlite_5.2.1_iphoneos-arm64e.deb
+Size: 7319886
+MD5sum: c4a916d4fbabe7fd29816b6a58e6b5b2
+SHA1: 37f1052b28b7b8a72207b3bf4a5f8e8c0efa954b
+SHA256: a2ddc4f15e7f933c81bdcdec2ff6364c110926b9dd92a0d3936f85bc1b9412ef
 Section: Tweaks
 Description: Lightweight YouTube Enhancer
 Author: dvntm
@@ -1835,6 +1817,42 @@ Name: YTLite
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
 
 Package: com.dvntm.ytlite
+Version: 5.2.2
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 20504
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_5.2.2_iphoneos-arm.deb
+Size: 7361308
+MD5sum: 443e2dba3cf987e5388b9f408da6bd55
+SHA1: a7c7d72313cae51e6e0aa5e744faecd3d7c4d3de
+SHA256: 132db2162a7a5163c36a9c6ce5637f45139c035279bacd36e8d3b97feba4ebc7
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 5.2~b1
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 16252
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_5.2~b1_iphoneos-arm64.deb
+Size: 6043940
+MD5sum: dea1ec20755f5d28814d478d8f9e47d4
+SHA1: add8eb5644242b4a186d0fd0cb34a3673c2a2dcb
+SHA256: 2f84e6eb52a0000e86538cd15090a2b4a69cc41e4cd73f2c674d5340ee6c1a58
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
 Version: 5.2~b1
 Architecture: iphoneos-arm64e
 Maintainer: dvntm
@@ -1863,42 +1881,6 @@ Size: 6041648
 MD5sum: 9d18e7a270a71868f77720201a12dcd5
 SHA1: 8fedf06f2acae2e003aada30517b9365ba9eae1e
 SHA256: 3f33da4ddea32e58f97a7c79d17110e54faac1be923c97d2535fa66a53835684
-Section: Tweaks
-Description: Lightweight YouTube Enhancer
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
-Name: YTLite
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
-
-Package: com.dvntm.ytlite
-Version: 5.2~b1
-Architecture: iphoneos-arm64
-Maintainer: dvntm
-Installed-Size: 16252
-Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_5.2~b1_iphoneos-arm64.deb
-Size: 6043940
-MD5sum: dea1ec20755f5d28814d478d8f9e47d4
-SHA1: add8eb5644242b4a186d0fd0cb34a3673c2a2dcb
-SHA256: 2f84e6eb52a0000e86538cd15090a2b4a69cc41e4cd73f2c674d5340ee6c1a58
-Section: Tweaks
-Description: Lightweight YouTube Enhancer
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
-Name: YTLite
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
-
-Package: com.dvntm.ytlite
-Version: 5.2~b2
-Architecture: iphoneos-arm
-Maintainer: dvntm
-Installed-Size: 16696
-Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_5.2~b2_iphoneos-arm.deb
-Size: 6401056
-MD5sum: ec67722190824e6cb6e92db948490e0d
-SHA1: 193c59f80d211b138c11a47cfa5d077fd585568f
-SHA256: 20a52de9704f43335cc25cad3a918ca85583ad8119e2e43ffc40e2ee318e72ba
 Section: Tweaks
 Description: Lightweight YouTube Enhancer
 Author: dvntm
@@ -1943,6 +1925,42 @@ Name: YTLite
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
 
 Package: com.dvntm.ytlite
+Version: 5.2~b2
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 16696
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_5.2~b2_iphoneos-arm.deb
+Size: 6401056
+MD5sum: ec67722190824e6cb6e92db948490e0d
+SHA1: 193c59f80d211b138c11a47cfa5d077fd585568f
+SHA256: 20a52de9704f43335cc25cad3a918ca85583ad8119e2e43ffc40e2ee318e72ba
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 5.2~b3
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 16696
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_5.2~b3_iphoneos-arm64.deb
+Size: 6402780
+MD5sum: 3344c9356b45402dbeb8e60e4a44985b
+SHA1: bdf82449b42e6c2fe9fc0e6d916c5d479bc5c5bd
+SHA256: 537b4fdc2b973ddd9f909c210a52b4ae36a129a2a54e54a83c34e542e37e6feb
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
 Version: 5.2~b3
 Architecture: iphoneos-arm
 Maintainer: dvntm
@@ -1971,24 +1989,6 @@ Size: 6403028
 MD5sum: 7d7d7b16579fb2d56d217a93a6ff724c
 SHA1: 787b54411e5489e6adb1c5b1e887f171661ee99b
 SHA256: 47ddf29b9fe24c822155a07a7a10c42c41d49e2b8647d93dc6feac8e3c1b7abb
-Section: Tweaks
-Description: Lightweight YouTube Enhancer
-Author: dvntm
-Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
-Name: YTLite
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
-
-Package: com.dvntm.ytlite
-Version: 5.2~b3
-Architecture: iphoneos-arm64
-Maintainer: dvntm
-Installed-Size: 16696
-Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_5.2~b3_iphoneos-arm64.deb
-Size: 6402780
-MD5sum: 3344c9356b45402dbeb8e60e4a44985b
-SHA1: bdf82449b42e6c2fe9fc0e6d916c5d479bc5c5bd
-SHA256: 537b4fdc2b973ddd9f909c210a52b4ae36a129a2a54e54a83c34e542e37e6feb
 Section: Tweaks
 Description: Lightweight YouTube Enhancer
 Author: dvntm
@@ -2052,15 +2052,15 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resource
 
 Package: com.dvntm.ytlite
 Version: 6.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: dvntm
 Installed-Size: 40592
 Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_6.0_iphoneos-arm64e.deb
-Size: 14025212
-MD5sum: 61409aaab43fe319f408f4cee7b359d4
-SHA1: 91ea0b0e073b731ab11100e5c8e675393731f88d
-SHA256: d5c38fc519f39d9e4265b2679ffee9219edac416d0b8a12117b4978b3742bf84
+Filename: debs/ytplus/com.dvntm.ytlite_6.0_iphoneos-arm64.deb
+Size: 14028850
+MD5sum: 4ac1bae53e86c4ba53ee96f586b6bd81
+SHA1: f11cdf5ed3336a287220899d4ad026da6c4f3a42
+SHA256: 9556c156350edf57a9d64392a068cf59878212e4157891e6800426c969ac995a
 Section: Tweaks
 Description: Lightweight YouTube Enhancer
 Author: dvntm
@@ -2088,15 +2088,69 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resource
 
 Package: com.dvntm.ytlite
 Version: 6.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: dvntm
 Installed-Size: 40592
 Depends: mobilesubstrate
-Filename: debs/ytplus/com.dvntm.ytlite_6.0_iphoneos-arm64.deb
-Size: 14028850
-MD5sum: 4ac1bae53e86c4ba53ee96f586b6bd81
-SHA1: f11cdf5ed3336a287220899d4ad026da6c4f3a42
-SHA256: 9556c156350edf57a9d64392a068cf59878212e4157891e6800426c969ac995a
+Filename: debs/ytplus/com.dvntm.ytlite_6.0_iphoneos-arm64e.deb
+Size: 14025212
+MD5sum: 61409aaab43fe319f408f4cee7b359d4
+SHA1: 91ea0b0e073b731ab11100e5c8e675393731f88d
+SHA256: d5c38fc519f39d9e4265b2679ffee9219edac416d0b8a12117b4978b3742bf84
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 6.0.1
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 40680
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_6.0.1_iphoneos-arm.deb
+Size: 14060672
+MD5sum: ef47ac6a087d227c005fc2b3044998f3
+SHA1: c48529fa345525869800b6aaf12457b8cd075160
+SHA256: a95e0056b975e3e6f38fde4354276f20f4c4bd8e786906fee6c4e36111df934a
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 6.0.1
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 40680
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_6.0.1_iphoneos-arm64e.deb
+Size: 14060482
+MD5sum: 2f263a0805b69eebef44e7609b6c9df2
+SHA1: f4235be0f29e9f213c82057a704544f2d597460c
+SHA256: c78b0ff5fa22ea7dcd6ba10ac952bae17ac2591b317648f00ca81b4b52de7e27
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 6.0.1
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 40680
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_6.0.1_iphoneos-arm64.deb
+Size: 14058386
+MD5sum: cf6e628db39b92e0d30cfeb148205298
+SHA1: f957dac813bcf7f100098c3b5bbe831c82ed0dcc
+SHA256: 13cd7c88148d90114b207bca5e2b5fcb7bd55d8f105b0c9fc119f87d389a3330
 Section: Tweaks
 Description: Lightweight YouTube Enhancer
 Author: dvntm
@@ -2178,24 +2232,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/main
 
 Package: com.ginsu.ytmusicultimate
 Version: 2.4
-Architecture: iphoneos-arm64
-Maintainer: dayanch96 & ginsu
-Installed-Size: 17916
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/ytmu/com.ginsu.ytmusicultimate_2.4_iphoneos-arm64.deb
-Size: 6576970
-MD5sum: 1c27a77fef1de73f9360c79c528c74ec
-SHA1: d3905173e84befb29b569c74caa487effdf8588b
-SHA256: e7d2e6682ecd73ab8e3b6a0db0bb8dfe3fdd7a0e7d49bea10be9909736cbb923
-Section: Tweaks
-Description: YouTube Music Premium
-Author: dayanch96 & ginsu
-Icon: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/icon.png
-Name: YTMusicUltimate
-Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/main/Resources/depiction.json
-
-Package: com.ginsu.ytmusicultimate
-Version: 2.4
 Architecture: iphoneos-arm64e
 Maintainer: dayanch96 & ginsu
 Installed-Size: 17916
@@ -2213,16 +2249,16 @@ Name: YTMusicUltimate
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/main/Resources/depiction.json
 
 Package: com.ginsu.ytmusicultimate
-Version: 2.4.1
-Architecture: iphoneos-arm64e
+Version: 2.4
+Architecture: iphoneos-arm64
 Maintainer: dayanch96 & ginsu
 Installed-Size: 17916
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/ytmu/com.ginsu.ytmusicultimate_2.4.1_iphoneos-arm64e.deb
-Size: 6572062
-MD5sum: 1359292410d2fc2a622dd6dfd39b1934
-SHA1: 68d1a86d608218a59484aad9c0c273c5c9bec191
-SHA256: f53220edcf618a500e376a7f8200199ee5e69d6e9cb9cd145bfd9ceafd199c18
+Filename: debs/ytmu/com.ginsu.ytmusicultimate_2.4_iphoneos-arm64.deb
+Size: 6576970
+MD5sum: 1c27a77fef1de73f9360c79c528c74ec
+SHA1: d3905173e84befb29b569c74caa487effdf8588b
+SHA256: e7d2e6682ecd73ab8e3b6a0db0bb8dfe3fdd7a0e7d49bea10be9909736cbb923
 Section: Tweaks
 Description: YouTube Music Premium
 Author: dayanch96 & ginsu
@@ -2250,6 +2286,24 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/main
 
 Package: com.ginsu.ytmusicultimate
 Version: 2.4.1
+Architecture: iphoneos-arm64e
+Maintainer: dayanch96 & ginsu
+Installed-Size: 17916
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/ytmu/com.ginsu.ytmusicultimate_2.4.1_iphoneos-arm64e.deb
+Size: 6572062
+MD5sum: 1359292410d2fc2a622dd6dfd39b1934
+SHA1: 68d1a86d608218a59484aad9c0c273c5c9bec191
+SHA256: f53220edcf618a500e376a7f8200199ee5e69d6e9cb9cd145bfd9ceafd199c18
+Section: Tweaks
+Description: YouTube Music Premium
+Author: dayanch96 & ginsu
+Icon: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/icon.png
+Name: YTMusicUltimate
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/main/Resources/depiction.json
+
+Package: com.ginsu.ytmusicultimate
+Version: 2.4.1
 Architecture: iphoneos-arm
 Maintainer: dayanch96 & ginsu
 Installed-Size: 17932
@@ -2268,24 +2322,6 @@ Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/main
 
 Package: me.jkhsjdhjs.youtube-native-share
 Version: 0.2.7
-Architecture: iphoneos-arm64e
-Maintainer: jkhsjdhjs
-Installed-Size: 56
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/yt-native-share/me.jkhsjdhjs.youtube-native-share_0.2.7_iphoneos-arm64e.deb
-Size: 5042
-MD5sum: b9002e950b4dd84d5ef384ea5923e264
-SHA1: afe44ee218bf0afde283325c37114faac94104fb
-SHA256: 32eaac704876db448dc72679c423e0ed786db4a77e764e3a891a9e6cb81b07b1
-Section: Tweaks
-Homepage: https://github.com/jkhsjdhjs/youtube-native-share
-Description: Bypass YouTubes own share sheet and use the system activity view instead.
- Avoids requesting a source identifier (si) with your data and sharing it with other people.
-Author: jkhsjdhjs
-Name: YouTube Native Share
-
-Package: me.jkhsjdhjs.youtube-native-share
-Version: 0.2.7
 Architecture: iphoneos-arm64
 Maintainer: jkhsjdhjs
 Installed-Size: 56
@@ -2295,6 +2331,24 @@ Size: 5114
 MD5sum: 629bb2a2fed34fce96de67e117646736
 SHA1: c6e05246c87024cc639cb6b56791b99ad7448c09
 SHA256: b5ee58951b6273d9c9c1c8168a6b508d10e4e0106b334d1d5f692d3bc91764d1
+Section: Tweaks
+Homepage: https://github.com/jkhsjdhjs/youtube-native-share
+Description: Bypass YouTubes own share sheet and use the system activity view instead.
+ Avoids requesting a source identifier (si) with your data and sharing it with other people.
+Author: jkhsjdhjs
+Name: YouTube Native Share
+
+Package: me.jkhsjdhjs.youtube-native-share
+Version: 0.2.7
+Architecture: iphoneos-arm64e
+Maintainer: jkhsjdhjs
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/yt-native-share/me.jkhsjdhjs.youtube-native-share_0.2.7_iphoneos-arm64e.deb
+Size: 5042
+MD5sum: b9002e950b4dd84d5ef384ea5923e264
+SHA1: afe44ee218bf0afde283325c37114faac94104fb
+SHA256: 32eaac704876db448dc72679c423e0ed786db4a77e764e3a891a9e6cb81b07b1
 Section: Tweaks
 Homepage: https://github.com/jkhsjdhjs/youtube-native-share
 Description: Bypass YouTubes own share sheet and use the system activity view instead.
