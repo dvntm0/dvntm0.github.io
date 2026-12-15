@@ -2158,6 +2158,60 @@ Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resourc
 Name: YTLite
 Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
 
+Package: com.dvntm.ytlite
+Version: 6.0.2
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 40864
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_6.0.2_iphoneos-arm64e.deb
+Size: 14107058
+MD5sum: 5122e84c7b76cc0513e775ce734a2e86
+SHA1: bd3669278a0142cb50e42e9b007c64deae4c7eec
+SHA256: 57341c6cc3fa0ee7fa7fa6d8c8c10ef2cdd03d3669c839f323df5066bd2779b5
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 6.0.2
+Architecture: iphoneos-arm
+Maintainer: dvntm
+Installed-Size: 40848
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_6.0.2_iphoneos-arm.deb
+Size: 14104796
+MD5sum: 261ae228637eb1cd37ee69203500cfe6
+SHA1: bb44a105ad721580e234f6c3542d29d36128914e
+SHA256: 23fa9b69d016be98d6a0a109575cadd234d7562759d345ea0d00e72a15faa96d
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Version: 6.0.2
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 40864
+Depends: mobilesubstrate
+Filename: debs/ytplus/com.dvntm.ytlite_6.0.2_iphoneos-arm64.deb
+Size: 14113570
+MD5sum: 62ec5c7442474e0cd5e631f1b3f5fe8d
+SHA1: 63d667450a683443f1c4c46253dae4cfd4ae699e
+SHA256: 0c609dbcf55850dad81d3ef1f40990f6b89f498167e83f4a305cd01a8346b1ff
+Section: Tweaks
+Description: Lightweight YouTube Enhancer
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+Name: YTLite
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
 Package: com.ginsu.ytmusicultimate
 Version: 2.3.1
 Architecture: iphoneos-arm64e
