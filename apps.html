@@ -1,452 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>Dan's IPAs</title>
-  <link rel="icon" href="img/favicon.png" />
-  <meta name="description" content="Direct IPA downloads for Dan's projects" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Downloads – dvntm</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <meta name="description" content="IPA files with the tweaks already inside, with changelogs.">
 
+  <meta property="og:url" content="https://repo.dvntm.com/apps.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Downloads">
+  <meta property="og:description" content="IPA files with the tweaks already inside, with changelogs.">
+  <meta property="og:image" content="https://repo.dvntm.com/img/og.png">
+  <meta property="og:site_name" content="dvntm">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="fonts/golos-text.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
   <style>
-    :root {
-      --bg: #0f0f0f;
-      --fg: #fff;
-      --fg2: #ccc;
-      --cell: #1b1b1b;
-      --cell2: #262626;
-      --accent: #007aff;
-      --r: 14px;
+    #list { margin-top: 44px; }
+    article { display: grid; grid-template-columns: 200px 1fr; gap: 20px 40px; padding: 34px 0; border-top: 1px solid var(--line); }
+    #list article:last-child { padding-bottom: 0; }
+    .id h2 { margin: 14px 0 4px; }
+    .id p { font-size: 15px; line-height: 1.5; color: var(--muted); }
+    .files li { display: flex; align-items: center; gap: 18px; padding: 7px 0; font-variant-numeric: tabular-nums; }
+    .files li:first-child { padding-top: 0; }
+    .files div { flex: 1; display: flex; flex-wrap: wrap; gap: 0 18px; }
+    .files b { font-weight: 600; width: 76px; }
+    .files span, .files small { color: var(--muted); font-size: 15px; }
+    .files small { white-space: nowrap; }
+    .files .btn { padding: 6px 14px; font-size: 15px; }
+    details { border-top: 1px solid var(--line); }
+    .files + details { margin-top: 12px; }
+    summary { list-style: none; display: flex; justify-content: space-between; align-items: center; padding: 12px 0; cursor: pointer; font-weight: 500; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: ""; width: 8px; height: 8px; margin: 0 5px 4px 0; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+    [open] > summary::after { transform: rotate(225deg); margin-bottom: -4px; }
+    summary:hover { color: var(--accent); }
+    details > div { padding-bottom: 18px; }
+    details li { position: relative; padding-left: 18px; margin-bottom: 6px; }
+    details li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+    details p { margin-bottom: 10px; }
+    .shots { display: flex; gap: 12px; overflow-x: auto; }
+    .shots img { height: 360px; border-radius: 10px; border: 1px solid var(--line); }
+    @media (max-width: 760px) {
+      #list { margin-top: 32px; }
+      article { grid-template-columns: 1fr; padding: 28px 0; }
+      .id { display: flex; align-items: center; gap: 16px; }
+      .id h2 { margin: 0; }
     }
-
-    body {
-      margin: 0;
-      padding: 24px 16px 80px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    h1 {
-      margin-bottom: 24px;
-      font-size: 1.6rem;
-      font-weight: 600;
-      text-align: center;
-    }
-
-    #ipa-list {
-      width: 100%;
-      max-width: 560px;
-    }
-
-    .ipa-cell {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 14px 16px;
-      background: var(--cell);
-      border-radius: var(--r);
-      margin-bottom: 12px;
-      transition: background 0.25s;
-      cursor: pointer;
-      user-select: none;
-    }
-
-    .ipa-cell:hover {
-      background: var(--cell2);
-    }
-
-    .ipa-cell img {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      flex-shrink: 0;
-    }
-
-    .ipa-info {
-      flex: 1;
-    }
-
-    .ipa-title {
-      margin: 0 0 4px;
-      font-size: 1.05rem;
-      font-weight: 500;
-    }
-
-    .ipa-meta {
-      margin: 0;
-      font-size: 0.85rem;
-      color: var(--fg2);
-    }
-
-    .ipa-date {
-      margin: 0;
-      font-size: 0.75rem;
-      color: var(--fg2);
-    }
-
-    .ipa-download {
-      padding: 10px 14px;
-      background: var(--accent);
-      border: none;
-      border-radius: var(--r);
-      color: #fff;
-      font-size: 0.9rem;
-      text-decoration: none;
-    }
-
-    .ipa-download:hover {
-      background: #0066d6;
-    }
-
-    .loading-msg {
-      text-align: center;
-      color: var(--fg2);
-      font-size: 0.95rem;
-      padding: 32px 0;
-    }
-
-    .loading-dots::after {
-      content: '';
-      animation: dots 1.2s steps(3, end) infinite;
-    }
-
-    @keyframes dots {
-      0%   { content: ''; }
-      33%  { content: '.'; }
-      66%  { content: '..'; }
-      100% { content: '...'; }
-    }
-
-    .error-msg {
-      text-align: center;
-      color: #ff6b6b;
-      font-size: 0.95rem;
-      padding: 32px 16px;
-      line-height: 1.5;
-    }
-
-    .retry-btn {
-      margin-top: 12px;
-      display: inline-block;
-      padding: 10px 20px;
-      background: var(--accent);
-      border: none;
-      border-radius: 10px;
-      color: #fff;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    .retry-btn:hover {
-      background: #0066d6;
-    }
-
-    #custom-modal {
-      position: fixed;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 9999;
-      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-      transition: opacity 0.3s;
-      pointer-events: none;
-      opacity: 0;
-    }
-
-    #custom-modal.show {
-      pointer-events: auto;
-      opacity: 1;
-    }
-
-    .modal-overlay {
-      position: absolute;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.5);
-    }
-
-    .modal-box {
-      position: relative;
-      background: #000;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 16px;
-      padding: 16px 20px;
-      width: calc(100% - 32px);
-      max-width: 340px;
-      max-height: calc(100dvh - 60px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      transform: scale(0.95);
-      opacity: 0;
-      transition: transform 0.3s ease, opacity 0.3s ease;
-      z-index: 1;
-      box-sizing: border-box;
-    }
-
-    #custom-modal.show .modal-box {
-      transform: scale(1);
-      opacity: 1;
-    }
-
-    @media (max-width: 600px) {
-      .modal-box {
-        width: calc(100vw - 50px);
-        height: calc(100vh - 50px);
-      }
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      font-size: 22px;
-      background: transparent;
-      border: none;
-      color: #fff;
-      cursor: pointer;
-      z-index: 3;
-    }
-
-    .modal-scroll {
-      overflow-y: auto;
-      flex: 1;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-    }
-
-    .modal-scroll::-webkit-scrollbar {
-      display: none;
-    }
-
-    .modal-fade-top,
-    .modal-fade-bottom {
-      position: absolute;
-      left: 0;
-      right: 0;
-      pointer-events: none;
-      z-index: 2;
-      opacity: 1;
-      transition: opacity 0.2s ease;
-    }
-
-    .modal-fade-top {
-      top: 16px;
-      height: 36px;
-      background: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0));
-    }
-
-    .modal-fade-bottom {
-      bottom: 56px;
-      height: 36px;
-      background: linear-gradient(to top, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0));
-    }
-
-    .modal-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    .modal-header img {
-      width: 56px;
-      height: 56px;
-      border-radius: 14px;
-    }
-
-    .modal-title {
-      margin: 0;
-      font-size: 1.1rem;
-      font-weight: 600;
-    }
-
-    .modal-meta {
-      margin: 2px 0 0;
-      font-size: 0.85rem;
-      color: #ccc;
-    }
-
-    .modal-desc {
-      white-space: pre-line;
-      line-height: 1.4;
-      margin: 0 0 16px;
-    }
-
-    .modal-shots {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      padding: 0 4px 4px;
-      margin-bottom: 20px;
-      scrollbar-width: none;
-    }
-
-    .modal-shots::-webkit-scrollbar {
-      display: none;
-    }
-
-    .modal-shots img {
-      width: 180px;
-      border-radius: 12px;
-      flex-shrink: 0;
-      scroll-snap-align: start;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-    }
-
-    .modal-button {
-      text-decoration: none;
-      display: block;
-      width: 100%;
-      padding: 12px 0;
-      background: var(--accent);
-      border: none;
-      border-radius: 12px;
-      font-size: 1rem;
-      font-weight: 500;
-      color: #fff;
-      text-align: center;
-      cursor: pointer;
-      position: relative;
-      z-index: 3;
-    }
-
-    .modal-button:hover {
-      background: #0066d6;
-    }
+    @media (max-width: 520px) { .files div { display: block; } .files li { gap: 14px; } .files b, .files span { display: block; line-height: 1.4; } }
+    .status { padding: 32px 0; border-top: 1px solid var(--line); color: var(--muted); }
+    .status button { display: block; margin-top: 14px; }
   </style>
 </head>
-
 <body>
-  <h1>Dan's IPA Library</h1>
-  <div id="ipa-list"></div>
 
-  <div id="custom-modal">
-    <div class="modal-overlay" onclick="hideModal()"></div>
-    <div class="modal-box">
-      <div class="modal-fade-top"></div>
-      <div class="modal-fade-bottom"></div>
-
-      <button class="modal-close" onclick="hideModal()">×</button>
-      <div id="modal-content" class="modal-scroll"></div>
-      <a id="modal-action" class="modal-button" download>Download</a>
-    </div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="https://dvntm.com">dvntm</a>
+    <nav>
+      <a href="./">Repositories</a>
+      <a href="apps.html" aria-current="page">Downloads</a>
+      <a href="https://dvntm.com/account">Account</a>
+    </nav>
   </div>
+</header>
 
-  <script>
-    const RAW_REPO_URL = 'https://raw.githubusercontent.com/dvntm0/AltStore/refs/heads/main/raw_repo.json';
-    const fmtSize = b => `${(b / 1048576).toFixed(1)} MB`;
+<main class="wrap">
+  <h1>Downloads</h1>
+  <p class="lead">IPA files with the tweaks already inside. Choose the one for your iOS version.</p>
+  <div id="list"></div>
+</main>
 
-    const modalContent = document.getElementById('modal-content');
-    const fadeTop = document.querySelector('.modal-fade-top');
-    const fadeBottom = document.querySelector('.modal-fade-bottom');
+<footer class="foot">
+  <div class="wrap">
+    <a href="https://github.com/dayanch96" style="--icon: url('img/github.svg')">GitHub</a>
+    <a href="https://t.me/dvntms" style="--icon: url('img/telegram.svg')">Telegram</a>
+    <a href="https://discord.gg/VN9ZSeMhEW" style="--icon: url('img/discord.svg')">Discord</a>
+    <a href="https://x.com/dayanch96" style="--icon: url('img/x.svg')">X</a>
+    <a href="https://www.boosty.to/dayanch96" style="--icon: url('img/boosty.svg')">Boosty</a>
+    <a href="https://www.buymeacoffee.com/dayanch96" style="--icon: url('img/buymeacoffee.svg')">Buy Me a Coffee</a>
+  </div>
+</footer>
 
-    function updateFadeVisibility() {
-      const { scrollTop, scrollHeight, clientHeight } = modalContent;
-      fadeTop.style.opacity = scrollTop > 0 ? '1' : '0';
-      fadeBottom.style.opacity = (scrollTop + clientHeight < scrollHeight) ? '1' : '0';
-    }
+<script>
+  const REPO_URL = 'https://raw.githubusercontent.com/dvntm0/AltStore/refs/heads/main/raw_repo.json'
+  const HOSTS = {
+    'com.google.ios.youtube': 'YouTube',
+    'com.google.ios.youtubemusic': 'YouTube Music',
+    'com.firecore.infuse': 'Infuse',
+    'com.vk.vkclient': 'VK',
+    'com.facebook.Facebook': 'Facebook',
+    'com.facebook.Messenger': 'Messenger',
+    'tv.twitch': 'Twitch',
+  }
+  const list = document.getElementById('list')
 
-    modalContent.addEventListener('scroll', updateFadeVisibility);
+  function el(tag, props, ...children) {
+    const node = Object.assign(document.createElement(tag), props)
+    node.append(...children)
+    return node
+  }
 
-    function showAppModal(app) {
-      const v = app.versions[0];
-      const shots = (app.screenshotURLs || []).map(u => `<img src="${u}" loading="lazy">`).join('');
+  function formatDate(iso) {
+    const date = new Date(iso)
+    return isNaN(date) ? '' : date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+  }
 
-      modalContent.innerHTML = `
-        <div class="modal-header">
-          <img src="${app.iconURL}" alt="">
-          <div>
-            <p class="modal-title">${app.name}</p>
-            <p class="modal-meta">v${app.version} • ${fmtSize(app.size)}</p>
-          </div>
-        </div>
-        <p class="modal-desc">${app.localizedDescription || app.subtitle || ''}</p>
-        ${shots ? `<div class="modal-shots">${shots}</div>` : ''}
-      `;
-
-      const shotsEl = modalContent.querySelector('.modal-shots');
-      if (shotsEl) shotsEl.scrollLeft = 0;
-
-      document.getElementById('modal-action').href = v.downloadURL;
-      document.getElementById('custom-modal').classList.add('show');
-
-      requestAnimationFrame(() => {
-        modalContent.scrollTop = 0;
-        updateFadeVisibility();
-      });
-    }
-
-    function hideModal() {
-      document.getElementById('custom-modal').classList.remove('show');
-    }
-
-    function formatDate(isoString) {
-      const date = new Date(isoString);
-      return date.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
-    }
-
-    function renderApps(apps) {
-      const list = document.getElementById('ipa-list');
-      list.innerHTML = '';
-
-      apps.forEach(app => {
-        const v = app.versions[0];
-        const cell = document.createElement('div');
-        cell.className = 'ipa-cell';
-        cell.innerHTML = `
-          <img src="${app.iconURL}" alt="${app.name}">
-          <div class="ipa-info">
-            <h3 class="ipa-title">${app.name}</h3>
-            <p class="ipa-meta">v${app.version} • ${fmtSize(app.size)}</p>
-            <p class="ipa-date">${formatDate(v.date)}</p>
-          </div>
-          <a class="ipa-download" href="${v.downloadURL}" download>Download</a>
-        `;
-        cell.querySelector('img').onclick =
-          cell.querySelector('.ipa-info').onclick = () => showAppModal(app);
-        list.appendChild(cell);
-      });
-    }
-
-    function showError() {
-      const list = document.getElementById('ipa-list');
-      list.innerHTML = `
-        <div class="error-msg">
-          Failed to load app list.<br>
-          <button class="retry-btn" onclick="loadIpaList()">Retry</button>
-        </div>
-      `;
-    }
-
-    async function loadIpaList() {
-      const list = document.getElementById('ipa-list');
-      list.innerHTML = `<p class="loading-msg">Fetching...<span class="loading-dots"></span></p>`;
-
-      for (let attempt = 0; attempt < 3; attempt++) {
-        try {
-          const res = await fetch(RAW_REPO_URL, { cache: 'no-store' });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          const data = await res.json();
-          if (!data.apps || !data.apps.length) throw new Error('Empty apps list');
-          renderApps(data.apps);
-          return;
-        } catch (e) {
-          console.warn(`Attempt ${attempt + 1} failed:`, e);
-          if (attempt < 2) {
-            await new Promise(r => setTimeout(r, 1000 * (attempt + 1)));
-          }
-        }
+  // Строки с "- " становятся списком, остальные — абзацами
+  function richText(source) {
+    const box = el('div')
+    let ul = null
+    for (const line of source.split('\n').map(l => l.trim()).filter(Boolean)) {
+      if (line.startsWith('- ')) {
+        if (!ul) box.append(ul = el('ul'))
+        ul.append(el('li', { textContent: line.slice(2) }))
+      } else {
+        ul = null
+        box.append(el('p', { textContent: line }))
       }
+    }
+    return box
+  }
 
-      showError();
+  function fileRow(app) {
+    const version = app.versions[0]
+    return el('li', {},
+      el('div', {},
+        el('b', { textContent: `iOS ${version.minOSVersion.replace(/\.0$/, '')}+` }),
+        el('span', { textContent: `${HOSTS[app.bundleIdentifier] || 'App'} ${app.version}` })),
+      el('small', { textContent: `${Math.round(app.size / 1048576)} MB` }),
+      el('a', { className: 'btn get', href: version.downloadURL, textContent: 'Download' }))
+  }
+
+  // Версия твика есть только в имени файла: ytp_6.0.3+21.50.4.ipa
+  function tweakVersion({ downloadURL, localizedDescription = '' }) {
+    return (downloadURL.match(/_([\d.]+)\+/) || localizedDescription.match(/v([\d.]*\d)/) || [])[1] || ''
+  }
+
+  function tweakBlock(apps) {
+    const app = apps[0]
+    const latest = app.versions[0]
+    const version = tweakVersion(latest)
+    const changes = (latest.localizedDescription || '').replace(/^[^\n-]*v[\d.]+:?\s*\n+/, '')
+    const features = (app.localizedDescription || app.subtitle || '')
+      .replace('Features:\n', '').replace(/^- Requires iOS.*\n/m, '').replace(/\*/g, '')
+
+    return el('article', {},
+      el('div', { className: 'id' },
+        el('img', { className: 'icon', src: app.iconURL, alt: '', width: 68, height: 68 }),
+        el('div', {},
+          el('h2', { textContent: app.name.replace(/\s*\(iOS.*\)/, '') }),
+          el('p', { textContent: version && `Version ${version}` }),
+          el('p', { textContent: formatDate(latest.date) }))),
+      el('div', {},
+        el('ul', { className: 'files' }, ...apps.map(fileRow)),
+        el('details', {}, el('summary', { textContent: `What’s new in ${version}` }), richText(changes)),
+        el('details', {}, el('summary', { textContent: 'Features and screenshots' }), richText(features),
+          el('div', { className: 'shots' },
+            ...(app.screenshotURLs || []).map(src => el('img', { src, alt: '', loading: 'lazy' }))))))
+  }
+
+  function render(apps) {
+    const tweaks = new Map()
+    for (const app of apps) {
+      const id = app.bundleIdentifier
+      tweaks.set(id, [...(tweaks.get(id) || []), app])
+    }
+    list.replaceChildren(...[...tweaks.values()].map(tweakBlock))
+    list.querySelector('details').open = true
+  }
+
+  async function load() {
+    list.replaceChildren(el('p', { className: 'status', textContent: 'Loading…' }))
+
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const res = await fetch(REPO_URL, { cache: 'no-store' })
+        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        const { apps } = await res.json()
+        if (!apps?.length) throw new Error('Empty apps list')
+        return render(apps)
+      } catch (e) {
+        console.warn(`Attempt ${attempt} failed:`, e)
+        if (attempt < 3) await new Promise(r => setTimeout(r, 1000 * attempt))
+      }
     }
 
-    loadIpaList();
-  </script>
+    list.replaceChildren(el('div', { className: 'status' }, 'Couldn’t load the list.',
+      el('button', { className: 'btn', type: 'button', textContent: 'Try again', onclick: load })))
+  }
+
+  load()
+</script>
 </body>
 </html>
